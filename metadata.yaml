@@ -1,0 +1,7 @@
+name: astrbot_plugin_chat_summary
+display_name: 群聊总结
+desc: 根据群聊记录总结聊天大纲
+help: 发送 /群聊总结 即可查看当前群聊的讨论大纲
+version: v1.0.0
+author: luan
+repo: ''

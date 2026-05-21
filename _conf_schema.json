@@ -1,0 +1,30 @@
+{
+  "page_size": {
+    "description": "每次分析的消息条数",
+    "type": "int",
+    "hint": "从群聊历史记录中读取的消息数量，数值越大分析越全面但耗时越长",
+    "default": 500
+  },
+  "max_topics": {
+    "description": "最多总结的话题数量",
+    "type": "int",
+    "hint": "提炼话题的上限数量",
+    "default": 3,
+    "slider": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "max_chars": {
+    "description": "输出最大字数",
+    "type": "int",
+    "hint": "控制总结输出的字数上限",
+    "default": 250,
+    "slider": {
+      "min": 50,
+      "max": 500,
+      "step": 10
+    }
+  }
+}
